@@ -18,6 +18,8 @@ export const sidebarZh: SidebarOptions = {
         '/zh/guide/bundler.md',
         '/zh/guide/migration.md',
         '/zh/guide/troubleshooting.md',
+        '/zh/guide/utils.md',
+        '/zh/guide/crud.md',
       ],
     },
   ],

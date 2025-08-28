@@ -18,6 +18,8 @@ export const sidebarEn: SidebarOptions = {
         '/guide/bundler.md',
         '/guide/migration.md',
         '/guide/troubleshooting.md',
+        '/guide/utils.md',
+        '/guide/crud.md',
       ],
     },
   ],
